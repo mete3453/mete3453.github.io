@@ -18,7 +18,7 @@ This page collects the data structures and algorithms I implemented in **C++** i
 | Lab | Topic | What I built | Code |
 |:---:|-------|--------------|:----:|
 | 1 | Git Introduction | Set up my GitHub repository, practiced staging, commits, branches, and pushes | [view](https://github.com/mete3453/mete3453.github.io/tree/main/labs/lab01-git-introduction) |
-| 2 | Functions & Arrays | Modular C++ functions for array traversal, updates, and basic operations | [view](https://github.com/mete3453/mete3453.github.io/tree/main/labs/lab02-functions-arrays) |
+| 2 | Functions & Arrays | Modular C++ functions for array traversal, updates, and basic operations | [view](https://github.com/mete3453/mete3453.github.io/tree/main/labs/lab01-git-introduction) |
 | 3 | Complexity Analysis | Benchmarked and compared O(n), O(n²), and O(log n) algorithms across input sizes | [view](https://github.com/mete3453/mete3453.github.io/tree/main/labs/lab03-complexity-analysis) |
 | 4 | Array List | Dynamic list backed by a resizable array supporting insert, remove, and search | [view](https://github.com/mete3453/mete3453.github.io/tree/main/labs/lab04-array-list) |
 | 5 | Linked List | Singly linked list with front/back/position insertions, deletion, and deep copy | [view](https://github.com/mete3453/mete3453.github.io/tree/main/labs/lab05-linked-list) |
